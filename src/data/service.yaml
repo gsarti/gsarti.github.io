@@ -9,6 +9,12 @@
   dateStart: 2026
   dateEnd: 2026
 - role: Organizing Committee
+  venue: ARGUS Benchmark
+  url: https://argus-benchmark.github.io/
+  linkLabel: ARGUS
+  dateStart: 2026
+  ongoing: true
+- role: Organizing Committee
   venue: EVALITA Shared Task on Automatic Italian Crossword Solving (Cruciverb-IT)
   dateStart: 2026
   dateEnd: 2026

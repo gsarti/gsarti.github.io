@@ -996,6 +996,39 @@
     - label: ArXiv
       url: https://arxiv.org/abs/2011.05197
       kind: pdf
+- id: nnbench
+  title: "NNbench: Benchmarking White-Box Interpretability Systems"
+  authors:
+    - Zikai Wang
+    - Jaden Fried Fiotto-Kaufman
+    - Adam Belfki
+    - Gabriele Sarti
+    - Emma Bortz
+    - Cheng Tan
+    - David Bau
+  date: 2026-12-01
+  type: preprint
+  venue: CoRR/2612.00974
+  venueShort: Preprint 2026
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2612.00974
+      kind: pdf
+- id: j-lens-loudness
+  title: "Model Internals Speak Volumes: J-Lens Loudness Predicts Decodability"
+  authors:
+    - Alexandru Dimofte
+    - David Bau
+    - Mario Giulianelli
+    - Gabriele Sarti
+  date: 2026-11-27
+  type: preprint
+  venue: CoRR/2611.38349
+  venueShort: Preprint 2026
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2611.38349
+      kind: pdf
 - id: goal-encoding
   featuredOrder: 1
   title: Goal Encoding in LLMs

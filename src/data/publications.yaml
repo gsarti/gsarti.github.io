@@ -218,6 +218,81 @@
     - label: Paper
       url: https://journals.openedition.org/ijcol/728
       kind: pdf
+- id: goal-encoding
+  featuredOrder: 1
+  title: Goal Encoding in LLMs
+  authors:
+    - Arnab Sen Sharma
+    - Eric Todd
+    - Sheridan Feucht
+    - Andy Arditi
+    - Rohit Gandikota
+    - Natalie Shapira
+    - Gabriele Sarti
+    - Constanza Fierro
+    - Lisa Schut
+    - David Bau
+  date: 2027-04-26
+  type: conference
+  status: forthcoming
+  venue: International Conference on Learning Representations (ICLR)
+  venueShort: ICLR 2027
+  citation:
+    containerTitle: International Conference on Learning Representations
+  abstract: In multi-step coding tasks, we identify a small set of attention heads that encode the next
+    sub-goal before the model starts writing the code for it. We can use this encoding to read out
+    the upcoming action in natural language, or patch it into another coding context to make the
+    model carry out the same action in a different programming language. We find evidence that the
+    model sustains the sub-goal throughout generation by re-reading the task specification and
+    comparing it with the progress made so far.
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2611.17297
+      kind: pdf
+    - label: Project page
+      url: https://goals.baulab.info/
+      kind: website
+- id: future-probes
+  featuredOrder: 3
+  title: Predicting Future Behaviors in Reasoning Models Enables Better Steering
+  authors:
+    - Evgenii Kortukov
+    - Piotr Komorowski
+    - Florian Klein
+    - Paula Engl
+    - Gabriele Sarti
+    - Seong Joon Oh
+    - Sebastian Lapuschkin
+    - Wojciech Samek
+  date: 2027-04-26
+  type: conference
+  status: forthcoming
+  venue: International Conference on Learning Representations (ICLR)
+  venueShort: ICLR 2027
+  citation:
+    containerTitle: International Conference on Learning Representations
+  abstract: Prior steering work implicitly relies on internal features that detect
+    behavior in already generated text, and these are poor predictors of future behavioral outcomes. Instead, we train
+    activation probes to predict future behavior likelihoods from intermediate reasoning steps.
+    These probes predict the most likely behavior with 64%–91% accuracy, revealing a separate type
+    of internal prediction features. Building on these prediction features, we introduce a
+    text-level steering method, Future Probe Controlled Generation. FPCG samples multiple candidate
+    sentences and chooses the best one according to a probe predicting the future behavior
+    likelihood. This enables steering with almost no output quality degradation. FPCG also enables
+    steering in several evaluations where activation steering fails.
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2606.11172
+      kind: pdf
+    - label: Code
+      url: https://github.com/kortukov/future_probes
+      kind: code
+    - label: Demo
+      url: https://behavior-distributions-demo.github.io/
+      kind: demo
+    - label: Materials
+      url: https://huggingface.co/future-probes
+      kind: website
 - id: topics-sociodemographics
   title: "Topics as Proxies for Sociodemographics: How Conversational Context Affects LLM Answers"
   authors:
@@ -1029,37 +1104,6 @@
     - label: Paper
       url: https://arxiv.org/abs/2611.38349
       kind: pdf
-- id: goal-encoding
-  featuredOrder: 1
-  title: Goal Encoding in LLMs
-  authors:
-    - Arnab Sen Sharma
-    - Eric Todd
-    - Sheridan Feucht
-    - Andy Arditi
-    - Rohit Gandikota
-    - Natalie Shapira
-    - Gabriele Sarti
-    - Constanza Fierro
-    - Lisa Schut
-    - David Bau
-  date: 2026-11-12
-  type: preprint
-  venue: CoRR/2611.17297
-  venueShort: Under Review
-  abstract: In multi-step coding tasks, we identify a small set of attention heads that encode the next
-    sub-goal before the model starts writing the code for it. We can use this encoding to read out
-    the upcoming action in natural language, or patch it into another coding context to make the
-    model carry out the same action in a different programming language. We find evidence that the
-    model sustains the sub-goal throughout generation by re-reading the task specification and
-    comparing it with the progress made so far.
-  links:
-    - label: Paper
-      url: https://arxiv.org/abs/2611.17297
-      kind: pdf
-    - label: Project page
-      url: https://goals.baulab.info/
-      kind: website
 - id: last-translation-benchmark
   title: Last Translation Benchmark
   authors:
@@ -1361,44 +1405,6 @@
     - label: Code
       url: https://github.com/DanielSc4/Commitment-Boundary
       kind: code
-- id: future-probes
-  featuredOrder: 3
-  title: Predicting Future Behaviors in Reasoning Models Enables Better Steering
-  authors:
-    - Evgenii Kortukov
-    - Piotr Komorowski
-    - Florian Klein
-    - Paula Engl
-    - Gabriele Sarti
-    - Seong Joon Oh
-    - Sebastian Lapuschkin
-    - Wojciech Samek
-  date: 2026-06-09
-  type: preprint
-  venue: CoRR/2606.11172
-  venueShort: Under Review
-  abstract: Prior steering work implicitly relies on internal features that detect
-    behavior in already generated text, and these are poor predictors of future behavioral outcomes. Instead, we train
-    activation probes to predict future behavior likelihoods from intermediate reasoning steps.
-    These probes predict the most likely behavior with 64%–91% accuracy, revealing a separate type
-    of internal prediction features. Building on these prediction features, we introduce a
-    text-level steering method, Future Probe Controlled Generation. FPCG samples multiple candidate
-    sentences and chooses the best one according to a probe predicting the future behavior
-    likelihood. This enables steering with almost no output quality degradation. FPCG also enables
-    steering in several evaluations where activation steering fails.
-  links:
-    - label: Paper
-      url: https://arxiv.org/abs/2606.11172
-      kind: pdf
-    - label: Code
-      url: https://github.com/kortukov/future_probes
-      kind: code
-    - label: Demo
-      url: https://behavior-distributions-demo.github.io/
-      kind: demo
-    - label: Materials
-      url: https://huggingface.co/future-probes
-      kind: website
 - id: agents-of-chaos
   featuredOrder: 4
   title: Agents of Chaos
